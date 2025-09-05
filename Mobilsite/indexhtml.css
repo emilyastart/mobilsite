@@ -1,0 +1,86 @@
+header ul {
+  list-style: none;
+  margin: 0.2em;
+  padding: 1em 2em;
+  /* top/bund højre/venstre*/
+  background-color: beige;
+  display: flex;
+}
+li {
+  padding: 1em 1em 1em 1em;
+  margin: 1em 1em 1em 1em;
+  margin-bottom: 1px;
+}
+nav a:hover {
+  background-color: bisque;
+  color: rgb(255, 255, 255);
+}
+.knap {
+  font-size: 1em;
+  background-color: beige;
+  margin: 3em;
+  padding: 1em;
+  border-radius: 1em;
+  text-decoration: none;
+}
+.knap:hover {
+  background-color: bisque;
+  color: white;
+}
+span {
+  content: "\261E";
+  font-size: 2em;
+  color: pink;
+  padding-left: 0.5em;
+}
+h1 {
+  font-family: "Oranienbaum", serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 40px;
+}
+h2 {
+  font-family: "Oranienbaum", serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 25px;
+}
+body {
+  font-family: "Oranienbaum", serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 18px;
+}
+dl {
+  font-family: "Oranienbaum", serif;
+  font-weight: 900;
+  font-style: normal;
+  font-size: 15px;
+  padding: 10px;
+  margin: 2.5px;
+}
+ul {
+  font-size: 17px;
+  padding-left: 2px;
+  margin-bottom: 1em;
+}
+dt {
+  font-size: 1.2em;
+  margin: 10px;
+  padding-left: 20px;
+}
+img {
+  width: 500px;
+  height: auto;
+  padding-top: 4em;
+  padding-top: 1em;
+  padding-left: 3em;
+  margin-left: 2em;
+}
+img {
+  border-radius: 7px;
+  box-shadow: 6px 8px 6px rgb(215, 195, 114);
+}
+body {
+  background-color: rgb(255, 255, 242);
+}
